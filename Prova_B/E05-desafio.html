@@ -8,12 +8,15 @@
     */
 
     //ENTRADA
-
-
+    const comissão = 300;
+    const SalarioFix = Number(prompt("informe o seu salario fixo").trim().replace(",","."));
+    const CarrosVendidos = Number(prompt("informe quantos carros voce vendeu").trim().replace(",","."));
+    const ValorCarTotal = Number(prompt("informe o valor total das vendas").trim().replace(",","."));
     //PROCESSAMENTO
-
-
+    const ComissãoTotal = (comissão * CarrosVendidos) + (ValorCarTotal * 0.05);
+    const SalarioTotal = SalarioFix + ComissãoTotal;
+    const SalarioFinal = SalarioTotal * 0.27
     //SAÍDA
-
+    alert(`o seu salario total é de R$${SalarioFinal.toFixed(2).replace(".", ",")}`);
 
 </script>

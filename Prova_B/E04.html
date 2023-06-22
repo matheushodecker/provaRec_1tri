@@ -1,13 +1,13 @@
 <meta charset="utf-8" />
 <script>
     //Elaborar um programa que pergunte ao usuário quantas horas e quantos minutos de duração possui uma partida. Calcule e informe a duração total da partida em número de minutos.
-    
+
     //ENTRADA
-
-
+    const Horas = Number(prompt("informe quantas horas tem uma partida").trim().replace(",", "."));
+    const Minutos = Number(prompt("informe quantos minutos tem uma partida").trim().replace(",", "."));
     //PROCESSAMENTO
+    const DuraçãoTotal = Math.round(Horas * 60) + Minutos;
+    //SAIDA
+    alert(`A partida dura ${DuraçãoTotal.replace(".", ",")}`);
 
-
-    //SAÍDA
-    
 </script>

@@ -4,12 +4,11 @@
     // Faça um script que leia o custo de fábrica do computador e calcule os custos adicionais, apresentando o custo final do computador ao comprador.
 
     //ENTRADA
-
-    
+const PrecoPc = Number(prompt("informe o preco de fabrica do PC").trim().replace(",","."));
+const Imposto = 0.3;
+const PorcentagemDaLoja = 0.45;
     //PROCESSAMENTO
-
-
+const PrecoFinal = PrecoPc + ((PrecoPc * Imposto) + (PrecoPc * PorcentagemDaLoja));
     //SAÍDA
-
-
+alert(`o preco final do PC sera de R$${PrecoFinal.toFixed(2).replace(".",",")}`);
 </script>

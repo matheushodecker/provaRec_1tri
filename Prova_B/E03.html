@@ -4,11 +4,13 @@
 
     //ENTRADA
 
-    
-    //PROCESSAMENTO
+    const Valor = Number(prompt("informe o valor a ser pago a cade dez minutos").trim().replace(",", "."));
+    const Tempo = Number(prompt("informe o tempo que o cliente ficou em minutos, Ex: 10 ou 100").trim().replace(",", "."));
 
+    //PROCESSAMENTO
+    const Preco = Valor * Math.ceil(Tempo);
 
     //SAÍDA
-
+    alert(`o valor total a ser pago e de R$${Preco.toFixed(2).replace(".",",")}`);
 
 </script>
